@@ -6,3 +6,4 @@
 - FaceBook  "[Neural Text Generation from Structured Data with Application to the Biography Domain](https://research.fb.com/wp-content/uploads/2017/02/neural-text-generation-emnlp-camera-ready.pdf)"
 - Kelvin Guu, Tatsunori B. Hashimoto, Yonatan Oren, Percy Liang. "[Generating Sentences by Editing Prototypes](https://arxiv.org/abs/1709.08878)" (2017)
 
+[E2E NLG Challenge](http://www.macs.hw.ac.uk/InteractionLab/E2E/)
